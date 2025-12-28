@@ -63,5 +63,4 @@ This project demonstrates how **PySpark** and **OLAP techniques** can be used to
 - Integration with machine learning for advanced analytics.
 - Real-time dashboards.
 
-## License
-Add your preferred license here (e.g., MIT or Apache 2.0).
+
